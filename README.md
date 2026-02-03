@@ -58,7 +58,7 @@ The model was validated using analytical SQL queries to ensure correctness and u
 - Revenue by region
 - Average delivery time by warehouse
 - Top-performing items by revenue
-- Order distribution by payment method
+- OPayment method %
 - Fact and OBT row-count integrity checks
 
 These queries confirm correct grain, joins, and metric behavior.
@@ -67,7 +67,6 @@ These queries confirm correct grain, joins, and metric behavior.
 
 ## Tools & Technologies
 - Databricks SQL
-- Delta Lake
 - Lucidchart (data model diagram)
 - GitHub for version control
 
